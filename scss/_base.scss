@@ -12,6 +12,7 @@
 //html
 html {
     scroll-behavior: smooth;
+    scroll-padding-top: 85px;
 }
 
 //estilo global
@@ -24,7 +25,7 @@ body {
 }
 
 //titulos
-h1{
+h1 {
     font-family: $fonte-destaque;
     font-weight: 700;
     color: $cor-branco;
@@ -37,7 +38,7 @@ h3,
 h4,
 h5,
 h6 {
-    font-family:$fonte-destaque;
+    font-family: $fonte-destaque;
     font-weight: 700;
     font-size: 70px;
     color: $cor-texto-escuro;
